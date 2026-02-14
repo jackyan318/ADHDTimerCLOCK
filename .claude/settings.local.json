@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(dir:*)",
+      "Bash(test:*)",
+      "Bash(node:*)",
+      "Bash(npm:*)",
+      "Bash(rustup:*)",
+      "Bash(curl:*)",
+      "Bash(sh -s -- -y)",
+      "Bash(export PATH:*)",
+      "Bash(npx tsc:*)",
+      "Bash(./node_modules/.bin/tsc:*)",
+      "Bash(npx -p typescript tsc:*)"
+    ]
+  }
+}
